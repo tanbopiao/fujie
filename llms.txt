@@ -1,0 +1,34 @@
+# Revival status
+
+> Fujie 符节 — community revival of passport.js, the iconic authentication middleware for Node.js
+
+## About
+
+- Upstream project: https://github.com/jaredhanson/passport
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- etc/
+- lib/
+- sponsors/
+- test/
+
+## Key files
+- .gitignore
+- .jshintrc
+- .npmignore
+- .travis.yml
+- ACKNOWLEDGMENTS.md
+- CHANGELOG.md
+- CONTRIBUTING.md
+- LICENSE
+- Makefile
+- NOTICE
